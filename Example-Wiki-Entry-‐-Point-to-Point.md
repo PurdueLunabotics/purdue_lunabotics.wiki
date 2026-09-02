@@ -9,7 +9,7 @@ Developed point-to-point control strategy for following paths in straight lines.
 ## Subscriptions
 | Topic Name | Message Type | Description |
 |------------|--------------|-------------|
-
+| `path`     | `Path`       | Path to follow. |
 
 ## Publishers
 | Topic Name | Message Type | Description |
